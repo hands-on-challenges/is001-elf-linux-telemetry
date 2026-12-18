@@ -1,0 +1,43 @@
+# Binários e artefatos de compilação C / ELF
+pktd-vuln
+pktd-hardened
+*.o
+*.out
+*.so
+*.a
+*.elf
+
+# Caches e ambientes Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Dumps, depuração, logs e profiling
+core
+core.*
+vgcore.*
+.gdb_history
+*.log
+*.tmp
+*.dump
+*.pcap
+*.pcapng
+perf.data*
+gmon.out
+
+# Variáveis de ambiente e pacotes locais
+.env
+.env.*
+*.zip
+
+# Editores e sistema operacional
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

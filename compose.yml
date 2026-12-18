@@ -1,0 +1,16 @@
+services:
+  lab:
+    build:
+      context: .
+      dockerfile: Containerfile
+    image: lab-01-pktd:latest
+    platform: linux/amd64
+    container_name: lab-01-pktd
+    stdin_open: true
+    tty: true
+    cap_add:
+      - SYS_PTRACE
+    security_opt:
+      - seccomp:unconfined
+    volumes:
+      - ./:/lab:Z
